@@ -17,7 +17,7 @@ public class Recepcionista extends Encargado {
 
     @Override
     protected void procesarExcusaEspecifica(Excusa excusa) {
-        excusa.aceptar();
+        excusa.aceptar(this);
         enviarEmail(excusa.getEmpleado().getEmail(), ASUNTO, CUERPO);
     }
 }

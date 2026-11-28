@@ -5,9 +5,9 @@ import com.excusas.model.*;
 import com.excusas.service.Contactos;
 import com.excusas.service.EmailSender;
 import com.excusas.service.RegistroDeProntuarios;
-import com.excusas.state.ModoNormal;
-import com.excusas.state.ModoProductivo;
-import com.excusas.state.ModoVago;
+import com.excusas.strategy.ModoNormal;
+import com.excusas.strategy.ModoProductivo;
+import com.excusas.strategy.ModoVago;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;
 import org.mockito.Mock;
@@ -119,14 +119,14 @@ class CadenaExcusasTest {
 
     @Test
     void elRechazoSeInformaTambienSiElUltimoEslabonEstaVagoOProductivo() {
-        for (var modo : List.of(new ModoVago(), new ModoProductivo(), new ModoNormal())) {
+        for (var estrategia : List.of(new ModoVago(), new ModoProductivo(), new ModoNormal())) {
             Recepcionista ultimo = new Recepcionista("Ana", "ana@x.com", 1, sender);
-            ultimo.setModo(modo);
+            ultimo.setEstrategia(estrategia);
             Excusa excusa = Motivo.INVEROSIMIL.nuevaExcusa(empleado);
 
             ultimo.revisarExcusa(excusa);
 
-            assertEquals(Excusa.MENSAJE_RECHAZO, excusa.getRespuestaFinal(), "modo " + modo.getClass().getSimpleName());
+            assertEquals(Excusa.MENSAJE_RECHAZO, excusa.getRespuestaFinal(), "estrategia " + estrategia.getClass().getSimpleName());
         }
     }
 
@@ -140,7 +140,7 @@ class CadenaExcusasTest {
     @Test
     void vagoDerivaSinEvaluarNiAvisarAlCto() {
         Recepcionista vago = new Recepcionista("Ana", "ana@x.com", 1, sender);
-        vago.setModo(new ModoVago());
+        vago.setEstrategia(new ModoVago());
         Responsable cadena = new CadenaBuilder()
                 .agregarResponsable(vago)
                 .agregarResponsable(new Recepcionista("Beto", "beto@x.com", 2, sender))
@@ -155,7 +155,7 @@ class CadenaExcusasTest {
     @Test
     void supervisoraAceptaUnaExcusaTrivialSiLaRecepcionistaEstaVaga() {
         Recepcionista vaga = new Recepcionista("Ana", "ana@x.com", 1, sender);
-        vaga.setModo(new ModoVago());
+        vaga.setEstrategia(new ModoVago());
         Responsable cadena = new CadenaBuilder()
                 .agregarResponsable(vaga)
                 .agregarResponsable(new SupervisoraArea("Laura", "laura@x.com", 2, sender))

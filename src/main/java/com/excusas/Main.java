@@ -14,7 +14,7 @@ public class Main {
     }
 
     private static String nombreModo(Encargado encargado) {
-        return encargado.getModo().getClass().getSimpleName();
+        return encargado.getEstrategia().getClass().getSimpleName();
     }
 
     private static void crearInterfaz() {
@@ -146,9 +146,9 @@ public class Main {
             Encargado seleccionado = (Encargado) comboEncargados.getSelectedItem();
             if (seleccionado != null) {
                 int minutos = (Integer) spnMinutos.getValue();
-                Object antes = seleccionado.getModo();
+                Object antes = seleccionado.getEstrategia();
                 seleccionado.tomarDescanso(minutos);
-                String efecto = seleccionado.getModo() == antes
+                String efecto = seleccionado.getEstrategia() == antes
                         ? "Sin efecto (fuera de 10-15 min)."
                         : "Ahora está " + nombreModo(seleccionado) + ".";
                 txtConsola.append("\n[*] " + seleccionado + " tomó un break de " + minutos + " min. " + efecto + "\n");

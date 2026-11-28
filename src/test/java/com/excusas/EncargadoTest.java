@@ -5,8 +5,8 @@ import com.excusas.chain.Recepcionista;
 import com.excusas.chain.Responsable;
 import com.excusas.model.Excusa;
 import com.excusas.service.EmailSender;
-import com.excusas.state.Estado;
-import com.excusas.state.PoliticaDeModo;
+import com.excusas.strategy.EstrategiaDeEvaluacion;
+import com.excusas.strategy.PoliticaDeModo;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;
 import org.mockito.Mock;
@@ -20,7 +20,7 @@ class EncargadoTest {
     @Mock
     private EmailSender sender;
     @Mock
-    private Estado modo;
+    private EstrategiaDeEvaluacion estrategia;
     @Mock
     private Excusa excusa;
 
@@ -31,21 +31,21 @@ class EncargadoTest {
     @Test
     void revisarExcusaDelegaEnElModoActual() {
         Encargado encargado = encargado();
-        encargado.setModo(modo);
+        encargado.setEstrategia(estrategia);
 
         encargado.revisarExcusa(excusa);
 
-        verify(modo).manejarExcusa(encargado, excusa);
+        verify(estrategia).manejarExcusa(encargado, excusa);
     }
 
     @Test
     void comenzarNuevoDiaDelegaEnElModoActual() {
         Encargado encargado = encargado();
-        encargado.setModo(modo);
+        encargado.setEstrategia(estrategia);
 
         encargado.comenzarNuevoDia();
 
-        verify(modo).alNuevoDia(encargado);
+        verify(estrategia).alNuevoDia(encargado);
     }
 
     @Test
@@ -69,12 +69,12 @@ class EncargadoTest {
     @Test
     void elCafeUsaLaPoliticaInyectada(@Mock PoliticaDeModo politica) {
         when(politica.cantidadTrasCafe()).thenReturn(3);
-        when(politica.modoPara(3)).thenReturn(modo);
+        when(politica.modoPara(3)).thenReturn(estrategia);
         Encargado encargado = encargado();
         encargado.setPolitica(politica);
 
         encargado.tomarCafe();
 
-        assertSame(modo, encargado.getModo());
+        assertSame(estrategia, encargado.getEstrategia());
     }
 }

@@ -1,5 +1,8 @@
 package com.excusas.model;
 
+import java.util.Arrays;
+import java.util.Locale;
+
 public enum Motivo {
     QUEDARSE_DORMIDO(ExcusaTrivial::new, false),
     PERDER_TRANSPORTE(ExcusaTrivial::new, false),
@@ -21,7 +24,19 @@ public enum Motivo {
         this.admiteDescripcion = admiteDescripcion;
     }
 
+    /** Si el motivo es abierto: quien carga la excusa escribe lo que dijo el empleado. */
     public boolean admiteDescripcion() { return admiteDescripcion; }
+
+    public static Motivo desde(String texto) {
+        if (texto == null || texto.isBlank()) {
+            throw new DatoInvalidoException("El motivo es obligatorio. Valores válidos: " + Arrays.toString(values()));
+        }
+        try {
+            return valueOf(texto.trim().toUpperCase(Locale.ROOT).replace(' ', '_'));
+        } catch (IllegalArgumentException e) {
+            throw new DatoInvalidoException("Motivo inexistente: '" + texto + "'. Valores válidos: " + Arrays.toString(values()));
+        }
+    }
 
     public Excusa nuevaExcusa(Empleado empleado) {
         return nuevaExcusa(empleado, "");

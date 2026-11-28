@@ -5,18 +5,23 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="9d59b6c6-13b8-4dce-bb10-4b418def1c20" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/excusas/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/excusas/Main.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/java/com/excusas/chain/CEO.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/excusas/chain/CEO.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/excusas/chain/Encargado.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/excusas/chain/Encargado.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/java/com/excusas/chain/GerenteHR.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/excusas/chain/GerenteHR.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/excusas/chain/Recepcionista.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/excusas/chain/Recepcionista.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/java/com/excusas/chain/SupervisoraArea.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/excusas/chain/SupervisoraArea.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/excusas/model/Excusa.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/excusas/model/Excusa.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/java/com/excusas/model/ExcusaCompleja.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/excusas/model/ExcusaCompleja.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/java/com/excusas/model/Motivo.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/excusas/model/Motivo.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/java/com/excusas/model/NivelExcusa.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/excusas/model/NivelExcusa.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/java/com/excusas/service/Contactos.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/excusas/service/Contactos.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/excusas/state/Estado.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/excusas/state/Estado.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/excusas/state/ModoProductivo.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/excusas/state/ModoProductivo.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/excusas/state/PoliticaDeModo.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/excusas/state/PoliticaDeModo.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/excusas/state/PoliticaEstandar.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/excusas/state/PoliticaEstandar.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/java/com/excusas/CadenaExcusasTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/com/excusas/CadenaExcusasTest.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/java/com/excusas/EncargadoTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/com/excusas/EncargadoTest.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/java/com/excusas/PoliticaDeModoTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/com/excusas/PoliticaDeModoTest.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -46,23 +51,23 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0123443954978653" />
-      <entry key="MS500" value="1.415235012045447" />
-      <entry key="S2" value="1.8027373887159535" />
-      <entry key="S5" value="1.9158606428701233" />
-      <entry key="S10" value="1.957010972177986" />
-      <entry key="S30" value="2.030658087246133" />
-      <entry key="S60" value="2.4624758302883554" />
-      <entry key="M2" value="3.6043290383695545" />
-      <entry key="M5" value="6.182145121291001" />
-      <entry key="M10" value="8.479518718890901" />
-      <entry key="M15" value="9.649439779059666" />
-      <entry key="M30" value="11.282238054320091" />
-      <entry key="H1" value="13.376724414073692" />
-      <entry key="H2" value="16.534110634850656" />
-      <entry key="H4" value="19.703150723234607" />
-      <entry key="D1" value="23.914275977519925" />
-      <entry key="W1" value="24.838994431170597" />
+      <entry key="MS100" value="1.014355030167067" />
+      <entry key="MS500" value="1.6041763616555547" />
+      <entry key="S2" value="2.4571902522751587" />
+      <entry key="S5" value="2.7595330648080743" />
+      <entry key="S10" value="2.8754695563876544" />
+      <entry key="S30" value="3.0020537108556686" />
+      <entry key="S60" value="3.4450707833590384" />
+      <entry key="M2" value="4.591568555482296" />
+      <entry key="M5" value="7.173381093310447" />
+      <entry key="M10" value="9.4735061541304" />
+      <entry key="M15" value="10.644877826736087" />
+      <entry key="M30" value="12.279570794978621" />
+      <entry key="H1" value="14.375143109815669" />
+      <entry key="H2" value="17.533133331608475" />
+      <entry key="H4" value="20.702568404715535" />
+      <entry key="D1" value="24.914158179970205" />
+      <entry key="W1" value="25.83897695219778" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
@@ -84,23 +89,23 @@
       <entry key="W1" value="0.0" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.012344429027220934" />
-      <entry key="MS500" value="0.44723022768383586" />
-      <entry key="S2" value="1.2256700843104937" />
-      <entry key="S5" value="1.6246358280913984" />
-      <entry key="S10" value="1.7988983364746156" />
-      <entry key="S30" value="1.972886368972855" />
-      <entry key="S60" value="2.4230461358522364" />
-      <entry key="M2" value="3.571374551800182" />
-      <entry key="M5" value="6.160889289987125" />
-      <entry key="M10" value="8.46673575677448" />
-      <entry key="M15" value="9.640351503849189" />
-      <entry key="M30" value="11.277297251796886" />
-      <entry key="H1" value="13.373838178873395" />
-      <entry key="H2" value="16.53228870845231" />
-      <entry key="H4" value="19.702043138952924" />
-      <entry key="D1" value="23.914047590338743" />
-      <entry key="W1" value="24.83896043116318" />
+      <entry key="MS100" value="0.01435503064251277" />
+      <entry key="MS500" value="0.6178354025994668" />
+      <entry key="S2" value="1.7990555762244178" />
+      <entry key="S5" value="2.410474655238169" />
+      <entry key="S10" value="2.6822785851017614" />
+      <entry key="S30" value="2.931009520675117" />
+      <entry key="S60" value="3.398851673554205" />
+      <entry key="M2" value="4.555190417078153" />
+      <entry key="M5" value="7.150737759592448" />
+      <entry key="M10" value="9.460023186911126" />
+      <entry key="M15" value="10.635321079557405" />
+      <entry key="M30" value="12.274394748266541" />
+      <entry key="H1" value="14.372139002691483" />
+      <entry key="H2" value="17.53125240459684" />
+      <entry key="H4" value="20.70143129857918" />
+      <entry key="D1" value="24.913924868088547" />
+      <entry key="W1" value="25.83894224852345" />
     </decayedShown>
   </component>
   <component name="PhpWorkspaceProjectConfiguration" interpreter_name="PHP" />
@@ -122,6 +127,7 @@
     "JUnit.AdministradorProntuariosTest.executor": "Run",
     "JUnit.All in excusas-sa-ferraro.executor": "Run",
     "JUnit.CEOTest.executor": "Run",
+    "JUnit.CadenaExcusasTest.executor": "Run",
     "JUnit.EmpleadoStateTest.empleadoPasaAModoProductivoAlTomarCafe.executor": "Run",
     "JUnit.EmpleadoStateTest.empleadoPasaAModoVagoAlTomarDescanso.executor": "Run",
     "JUnit.EmpleadoStateTest.empleadoProductivoBajaANormalAlTomarDescanso.executor": "Run",
@@ -137,12 +143,19 @@
     "JUnit.SupervisoraAreaTest.executor": "Run",
     "JUnit.SupervisoraAreaTest.supervisoraAceptaCorteDeLuzYEnviaEmailAEdesur.executor": "Run",
     "JUnit.com.excusas in excusas-sa-ferraro.executor": "Run",
+    "JUnit.java in excusas-sa-ferraro.executor": "Run",
+    "Maven.excusas [test].executor": "Run",
     "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RequestMappingsPanelOrder0": "0",
+    "RequestMappingsPanelOrder1": "1",
+    "RequestMappingsPanelWidth0": "75",
+    "RequestMappingsPanelWidth1": "75",
     "RunOnceActivity.MCP Project settings loaded": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.git.unshallow": "true",
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
     "SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "Spring Boot.ExcusasApplication.executor": "Run",
     "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
     "git-widget-placeholder": "master",
     "ignore.virus.scanning.warn.message": "true",
@@ -156,7 +169,7 @@
     "project.structure.last.edited": "Project",
     "project.structure.proportion": "0.0",
     "project.structure.side.proportion": "0.0",
-    "settings.editor.selected.configurable": "preferences.pluginManager",
+    "settings.editor.selected.configurable": "Errors",
     "to.speed.mode.migration.done": "true",
     "vue.rearranger.settings.migration": "true"
   }
@@ -166,7 +179,7 @@
       <recent name="com.excusas.chain" />
     </key>
   </component>
-  <component name="RunManager" selected="Application.Main">
+  <component name="RunManager" selected="JUnit.CadenaExcusasTest">
     <configuration name="Main" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <option name="MAIN_CLASS_NAME" value="com.excusas.Main" />
       <module name="excusas-sa-ferraro" />
@@ -188,22 +201,7 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="ReglasDeNegocioTest" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
-      <module name="excusas-sa-ferraro" />
-      <extension name="coverage">
-        <pattern>
-          <option name="PATTERN" value="com.excusas.chain.*" />
-          <option name="ENABLED" value="true" />
-        </pattern>
-      </extension>
-      <option name="PACKAGE_NAME" value="com.excusas.chain" />
-      <option name="MAIN_CLASS_NAME" value="com.excusas.chain.ReglasDeNegocioTest" />
-      <option name="TEST_OBJECT" value="class" />
-      <method v="2">
-        <option name="Make" enabled="true" />
-      </method>
-    </configuration>
-    <configuration name="com.excusas in excusas-sa-ferraro" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+    <configuration name="CadenaExcusasTest" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
       <module name="excusas-sa-ferraro" />
       <extension name="coverage">
         <pattern>
@@ -212,35 +210,40 @@
         </pattern>
       </extension>
       <option name="PACKAGE_NAME" value="com.excusas" />
-      <option name="TEST_OBJECT" value="package" />
+      <option name="MAIN_CLASS_NAME" value="com.excusas.CadenaExcusasTest" />
+      <option name="TEST_OBJECT" value="class" />
       <method v="2">
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="Python tests in test" type="tests" factoryName="Autodetect" temporary="true" nameIsGenerated="true">
+    <configuration name="java in excusas-sa-ferraro" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
       <module name="excusas-sa-ferraro" />
-      <option name="ENV_FILES" value="" />
-      <option name="INTERPRETER_OPTIONS" value="" />
-      <option name="PARENT_ENVS" value="true" />
-      <option name="SDK_HOME" value="" />
-      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/src/test" />
-      <option name="IS_MODULE_SDK" value="true" />
-      <option name="ADD_CONTENT_ROOTS" value="true" />
-      <option name="ADD_SOURCE_ROOTS" value="true" />
-      <option name="DEBUG_JUST_MY_CODE" value="false" />
-      <option name="RUN_TOOL" value="" />
-      <option name="_new_additionalArguments" value="&quot;&quot;" />
-      <option name="_new_target" value="&quot;$PROJECT_DIR$/src/test&quot;" />
-      <option name="_new_targetType" value="&quot;PATH&quot;" />
-      <method v="2" />
+      <option name="TEST_OBJECT" value="directory" />
+      <dir value="$PROJECT_DIR$/src/test/java" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="ExcusasApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" temporary="true" nameIsGenerated="true">
+      <module name="excusas-sa-ferraro" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.excusas.ExcusasApplication" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.excusas.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
     </configuration>
     <recent_temporary>
       <list>
+        <item itemvalue="JUnit.CadenaExcusasTest" />
+        <item itemvalue="JUnit.java in excusas-sa-ferraro" />
+        <item itemvalue="Spring Boot.ExcusasApplication" />
         <item itemvalue="Application.Main" />
         <item itemvalue="JUnit.All in excusas-sa-ferraro" />
-        <item itemvalue="Python tests.Python tests in test" />
-        <item itemvalue="JUnit.com.excusas in excusas-sa-ferraro" />
-        <item itemvalue="JUnit.ReglasDeNegocioTest" />
       </list>
     </recent_temporary>
   </component>
@@ -261,11 +264,16 @@
       <workItem from="1792980512020" duration="4364000" />
       <workItem from="1793458831856" duration="10246000" />
       <workItem from="1793503968980" duration="7652000" />
-      <workItem from="1793544250398" duration="3802000" />
+      <workItem from="1793544250398" duration="4418000" />
+      <workItem from="1795894752348" duration="5624000" />
     </task>
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
+  </component>
+  <component name="XSLT-Support.FileAssociations.UIState">
+    <expand />
+    <select />
   </component>
 </project>
